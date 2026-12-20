@@ -32,6 +32,7 @@ jobs:
     with:
       flowly-ref: 94d3e227a4014478ad66cf039aefafd9ebb5dae4
       autonomy-policy: .flowly/factory-autonomy.json
+      model: openrouter/z-ai/glm-5.3:free
       # base-branch: release
       # verifier-prepare: npm-ci
       # app-client-id: Iv23liExample
